@@ -1,0 +1,29 @@
+{
+  "name": "bellatrix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sneha02486/Bellatrix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sneha02486/Bellatrix/issues"
+  },
+  "homepage": "https://github.com/Sneha02486/Bellatrix#readme",
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "tsx": "^4.23.15"
+  }
+}
