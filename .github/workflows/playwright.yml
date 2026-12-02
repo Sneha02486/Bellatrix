@@ -32,10 +32,22 @@ jobs:
           QA_PASSWORD: ${{ secrets.QA_PASSWORD }}
         run: npx playwright test
 
+      - name: Generate single-file Allure report
+        if: ${{ !cancelled() }}
+        run: npx allure generate allure-results --clean --single-file -o allure-report
+
       - name: Upload Playwright HTML report
         uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
           path: playwright-report/
+          retention-days: 30
+
+      - name: Upload Allure HTML report
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: allure-report
+          path: allure-report/index.html
           retention-days: 30
