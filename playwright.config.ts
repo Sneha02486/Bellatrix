@@ -6,15 +6,20 @@ dotenv.config({ path: path.resolve(__dirname, 'env/.env.qa') });
 
 export default defineConfig({
   testDir: './tests',
-  fullyParallel: true,
+  fullyParallel: false,
   forbidOnly: !!process.env.CI,
-  retries: process.env.CI ? 2 : 0,
-  workers: 2,
+  retries: process.env.CI ? 2 : 1,
+  workers: 1,
   timeout: 60000,
-  reporter: 'html',
+
+  // Use both HTML and Allure reporters
+  reporter: [
+    ['html'],
+    ['allure-playwright', { resultsDir: 'allure-results' }],
+  ],
 
   use: {
-    baseURL: 'https://demos.bellatrix.solutions',
+    baseURL: process.env.BASE_URL || 'https://demos.bellatrix.solutions',
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
   },
