@@ -1,0 +1,59 @@
+{
+  "products": {
+    "all": ["Falcon 9", "Proton Rocket", "Proton-M", "Saturn V", "Falcon Heavy"],
+    "defaultOrder": ["Falcon 9", "Proton Rocket", "Proton-M", "Saturn V", "Falcon Heavy"],
+    "lowToHighNames": ["Proton-M", "Falcon 9", "Saturn V", "Falcon Heavy", "Proton Rocket"],
+    "lowToHighPrices": ["Falcon 9", "Saturn V", "Falcon Heavy", "Proton Rocket", "Proton-M"],
+    "highToLowPrices": ["Proton-M", "Proton Rocket", "Falcon Heavy", "Saturn V", "Falcon 9"],
+    "salePrices": {
+      "Falcon 9": 50,
+      "Saturn V": 120,
+      "Falcon Heavy": 1200,
+      "Proton Rocket": 4500000
+    },
+    "outOfStock": "Proton-M",
+    "categories": ["Big Rockets", "Huge Rockets", "Small Rockets"]
+  },
+  "search": {
+    "fragment": "Falcon",
+    "fragmentMatches": ["Falcon 9", "Falcon Heavy"],
+    "caseTests": ["FALCON", "falcon", "FaLcOn"],
+    "noMatch": "QA-NoMatch-72941",
+    "specialChars": ["<script>alert(1)</script>", "' OR 1=1--", "\"\"", "%", "&"]
+  },
+  "coupons": {
+    "birthdayCode": "happybirthday",
+    "invalidCode": "QA-NO-72941"
+  },
+  "billing": {
+    "firstName": "Asha",
+    "lastName": "Shopper",
+    "street": "1 Test Street",
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "state": "Sofia-Grad",
+    "zip": "1000",
+    "phone": "020000000",
+    "email": "qa@example.com",
+    "badEmail": "invalid",
+    "badPhone": "abc"
+  },
+  "blog": {
+    "titles": ["Proton (rocket family)", "Falcon 9"]
+  },
+  "account": {
+    "badUsername": "qa_guest_821",
+    "badPassword": "DemoTest821!",
+    "greetingName": "Berlin Spaceflowers"
+  },
+  "contact": {
+    "firstName": "Asha",
+    "lastName": "Rao",
+    "email": "asha.rao@example.com",
+    "badEmail": "invalid",
+    "pass": "Bronze",
+    "session": "Session 1",
+    "overnight": "No",
+    "allPasses": ["Bronze", "Silver", "Gold"]
+  }
+}
