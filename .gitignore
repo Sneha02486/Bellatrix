@@ -8,5 +8,5 @@ node_modules/
 /playwright/.auth/
 
 
-env/.env.qa
+
 tests/example.spec.ts
